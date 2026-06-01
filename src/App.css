@@ -1,0 +1,44 @@
+.root {
+}
+
+.container {
+  width: 500px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+input,
+select {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.summary {
+  margin-top: 20px;
+}
+
+.income {
+  background-color: lightgreen;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.expense {
+  background-color: lightcoral;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.warning {
+  color: red;
+  font-weight: bold;
+}
